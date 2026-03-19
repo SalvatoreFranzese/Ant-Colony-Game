@@ -1,0 +1,25 @@
+
+q
+java:S3824Ó"NReplace this "Map.get()" and condition with a call to "Map.computeIfAbsent()".(øä›¢úÿÿÿÿ8çƒÙ—3
+l
+java:S3824Â"NReplace this "Map.get()" and condition with a call to "Map.computeIfAbsent()".(Ñ¿ş8çƒÙ—3
+l
+java:S3824ä"NReplace this "Map.get()" and condition with a call to "Map.computeIfAbsent()".(³…Êô8çƒÙ—3
+Ÿ
+java:S1186ë"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(Ü³Í8çƒÙ—3
+¤
+java:S1186ò"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(µ·öÅûÿÿÿÿ8çƒÙ—3
+u
+java:S3776ƒ"RRefactor this method to reduce its Cognitive Complexity from 18 to the 15 allowed.(ÌÆÁŒÿÿÿÿÿ8öƒÙ—3
+Q
+java:S1905£"3Remove this unnecessary cast to "PhysicsComponent".(ß¾†‚8†„Ù—3
+X
+java:S1905¦"5Remove this unnecessary cast to "TransformComponent".(Åºõàÿÿÿÿÿ8†„Ù—3
+O
+java:S1905©"1Remove this unnecessary cast to "InputComponent".(Æ¬÷—8†„Ù—3
+X
+java:S1905¬"5Remove this unnecessary cast to "AnimationComponent".(Ìâ¯şÿÿÿÿ8†„Ù—3
+P
+java:S1905¯"2Remove this unnecessary cast to "RenderComponent".(Ó—İ8Ô©ë—3
+S
+java:S1905³"5Remove this unnecessary cast to "BehaviourComponent".(Âï¼¬8†„Ù—3

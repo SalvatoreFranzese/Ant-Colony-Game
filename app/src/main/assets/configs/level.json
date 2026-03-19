@@ -1,0 +1,22 @@
+{
+  "antNestLevelToWin": 20,
+  "levelTime": 60.0,
+  "startingAnts": 2,
+  "startingFood": 35,
+  "startingAntNestLevel": 1,
+  "antSpeed": 45.0,
+  "antBoostSpeed": 75.0,
+  "antBoostDuration": 10.0,
+  "foodSpawnAmount": 40,
+  "foodSpawnInterval": 20,
+  "barrelSpawnAmount": 3,
+  "barrelSpawnInterval": 28,
+  "foodCostForAddingAnts": 5,
+  "foodCostForAntBoost": 6,
+  "antCostIncrement": 3,
+  "boostCostIncrement": 4,
+  "timeBonusPerFood": 0.8,
+  "timePenaltyPerAntDestroyed": 1,
+  "rainStartDelay": 25,
+  "rainDuration": 10
+}

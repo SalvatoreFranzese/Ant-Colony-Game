@@ -1,0 +1,8 @@
+
+b	java:S112"FDefine and throw a dedicated exception instead of using a generic one.(éÌ¹Ø8ƒèÉŸ‘3
+R
+java:S2065"0Remove the "transient" modifier from this field.(Ñí‹¦øÿÿÿÿ8èÉŸ‘3
+M
+java:S2065"0Remove the "transient" modifier from this field.(˜Û˜Š8èÉŸ‘3
+O
+java:S1113%"-Do not override the Object.finalize() method.(œäºÒúÿÿÿÿ8èÉŸ‘3
